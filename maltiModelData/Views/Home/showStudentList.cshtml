@@ -1,0 +1,21 @@
+﻿<h1>Hy i am student list</h1>
+@model IEnumerable<maltiModelData.Models.Student>
+<div class="container">
+    @{
+        foreach (var item in Model)
+        {
+            <div class="row">
+               <div class="col-lg-4">@item.RollNO</div>
+               <div class="col-lg-4">@item.Name</div>
+               <div class="col-lg-4">@item.Age</div>
+               <div class="col-lg-4">@item.Gender</div>
+               <div class="col-lg-4">@item.Course</div>
+
+            </div>
+
+           
+
+        }
+    }
+
+</div>
